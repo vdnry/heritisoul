@@ -5,10 +5,8 @@ iframe {
 
 html {
     height: 100%;
-    background: #000000;
-    background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 77, 1) 100%);
-    background-repeat: no-repeat;
-    background-size: cover;
+    background: rgb(36,36,36);
+    transition: 1s ease;
 }
 
 section, footer{

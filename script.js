@@ -11,6 +11,7 @@ function displayHome() {
     hideAllSections();
     document.getElementById("home").style.display = "block";
     document.getElementById("home-link").classList.add("active");
+    document.getElementsByTagName("html")[0].style.background = "rgb(36,36,36)"
 }
 
 function displayDNA() {
@@ -18,6 +19,7 @@ function displayDNA() {
     hideAllSections();
     document.getElementById("dna").style.display = "block";
     document.getElementById("dna-link").classList.add("active");
+    document.getElementsByTagName("html")[0].style.background = "rgb(27,27,27)"
 }
 
 function displaySimulator() {
@@ -25,6 +27,7 @@ function displaySimulator() {
     hideAllSections();
     document.getElementById("simulator").style.display = "block";
     document.getElementById("simulator-link").classList.add("active");
+    document.getElementsByTagName("html")[0].style.background = "rgb(18,18,18)"
 }
 
 function displayGiraffe() {
@@ -32,6 +35,7 @@ function displayGiraffe() {
     hideAllSections();
     document.getElementById("giraffe").style.display = "block";
     document.getElementById("giraffe-link").classList.add("active");
+    document.getElementsByTagName("html")[0].style.background = "rgb(9,9,9)"
     document.getElementById("giraffe-model").contentWindow.getElementByTagName("body").focus();
 }
 
