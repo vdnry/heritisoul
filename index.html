@@ -5,47 +5,105 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <link rel="shortcut icon" href="TemplateData/favicon.ico">
-    <link rel="stylesheet" href="TemplateData/style.css">
-    <link rel="manifest" href="manifest.webmanifest">
-    <link rel="import" href="http://example.com/elements.html">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
     <title>Heritisoul</title>
 </head>
 
-<body>
+<body class="text-light" id="body">
     <header>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#dna">DNA</a>
-            <a href="#simulator">Simulator</a>
-            <a href="#giraffe">Giraffe</a>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+            <div class="container-fluid"> <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#container-div"> <span class="navbar-toggler-icon"></span> </button>
+                <div class="collapse navbar-collapse d-lg-flex" id="container-div">
+                    <a class="navbar-brand col-lg-3 mb-2" href="#">
+                        Heritisoul
+                    </a>
+                    <ul class="navbar-nav col-lg-6 justify-content-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link home active" id="home-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link dna" id="dna-link" href="#dna">DNA</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link simulator" id="simulator-link" href="#simulator">Simulator</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link giraffe" id="giraffe-link" href="#giraffe">Giraffe</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
     <main>
         <section id="home">
-            <h1>DNA and Genetic Algorithms</h1>
-            <h2>By Heritisoul</h2>
-            <a href="#dna">View 3D DNA Model</a><br>
-            <a href="#simulator">View Genetic Algorithm Simulator</a><br>
-            <a href="#giraffe">View 3D Giraffe Example</a>
+            <div class="container py-lg-5">
+                <h1 class="display-3">DNA and Genetic Algorithms</h1>
+                <h2 class="display-5">By Heritisoul</h2>
+            </div>
+            <div class="album pt-4 pb-5">
+                <div class="container">
+                    <div class="row row-cols-1 row-cols-lg-3 g-3">
+                        <div class="col">
+                            <a id="dna-link2" class="dna" href="#dna">
+                                <div class="container img-container">
+                                    <img src="/images/dna.png" height="100%" width="100%">
+                                    <div class="lead top-text text-white hover-text">
+                                        <p class="lead text-white">View 3D DNA Model</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a id="simulator-link2" class="simulator" href="#simulator">
+                                <div class="container img-container">
+                                    <img src="/images/simulator.png" height="100%" width="100%">
+                                    <div class="lead top-text text-white hover-text">
+                                        <p class="lead text-white">View Genetic Algorithm Simulator</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a id="giraffe-link2" class="giraffe" href="#giraffe">
+                                <div class="container img-container">
+                                    <img src="/images/giraffe.png" height="100%" width="100%">
+                                    <div class="lead top-text text-white hover-text">
+                                        <p class="lead text-white">View 3D Giraffe Example</p>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-        <section id="dna">
-            <h2>DNA 3D Model</h2>
-            <iframe src="https://dna.vdnry.tech" width="960" height="540" title="3D DNA Model"></iframe>
+        <section id="dna" class="pb-4">
+            <h2 class="display-5">DNA 3D Model</h2><br>
+            <iframe src="https://dna.vdnry.tech" title="3D DNA Model" id="dna-model"></iframe>
         </section>
-        <section id="simulator">
-            <h2>Genetic Algorithm Simulator</h2>
-            <iframe src="https://heritisoul.netlify.app" width="960" height="540" title="Genetic Algorithm Simulator"></iframe>
+        <section id="simulator" class="pb-4">
+            <h2 class="display-5">Genetic Algorithm Simulator</h2><br>
+            <iframe src="https://heritisoul.netlify.app" title="Genetic Algorithm Simulator"
+                id="simulator-model"></iframe>
         </section>
-        <section id="giraffe">
-            <h2>Giraffe 3D Model</h2>
-            <iframe src="https://giraffe.vdnry.tech" width="960" height="540" title="3D Giraffe Model"></iframe>
+        <section id="giraffe" class="pb-4">
+            <h2 class="display-5">Giraffe 3D Model</h2><br>
+            <iframe src="https://giraffe.vdnry.tech" title="3D Giraffe Model" id="giraffe-model"></iframe>
         </section>
     </main>
+    <br>
     <footer>
         <p>&copy; 2025 Heritisoul. All rights reserved.</p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>

@@ -1,0 +1,47 @@
+
+
+iframe {
+    aspect-ratio: 16 / 9;
+    width: 60%;
+}
+
+html, body {
+    height: 100%;
+    background: #000000;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 77, 1) 100%);
+}
+
+section, footer{
+    text-align: center;
+}
+
+#logo {
+    height: 20px;
+    margin-right: 10px;
+}
+
+.img-container {
+  position: relative;
+}
+
+.hover-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.img-container:hover .hover-text {
+  opacity: 1;
+}
+
+.img-container:hover img {
+  filter: blur(2px) brightness(50%);
+  transition: filter 0.3s ease;
+}
